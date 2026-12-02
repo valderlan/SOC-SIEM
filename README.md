@@ -156,6 +156,8 @@ Toda a documentação técnica, guias operacionais, relatórios por etapa e rote
 - **[Guia de Uso, Operação e Comandos](docs/guia_de_uso_e_operacao.md):** pré-requisitos, como subir do zero, como reiniciar após reboot, todos os comandos da CLI e troubleshooting.
 - **[Arquitetura e Detalhes Técnicos](docs/arquitetura_e_detalhes_tecnicos.md):** explicação minuciosa dos containers, rede `soclab-net`, namespace compartilhado `nftables`, regras Suricata (`910001–910006`) e Wazuh (`100101–100151`), estrutura do código Python e prevenção de loops.
 - **[Roteiro Sugerido de Apresentação e Experimento](docs/roteiro_apresentacao_e_experimento.md):** passo a passo cronometrado para apresentar o trabalho à banca, com o que falar, o que mostrar em cada aba e o resultado esperado de cada comando.
+- **[Roteiro de Gravação de Vídeo Sem Áudio (5 a 8 min)](docs/roteiro_video_apresentacao.md):** roteiro passo a passo para apresentação individual somente com tela acompanhado do script interativo [`scripts/demo_video.ps1`](scripts/demo_video.ps1).
+- **[Manual Completo de Execução, Gravação de Vídeo e Continuidade](docs/manual_execucao_e_gravacao_video.md):** guia autossuficiente com arquitetura, troubleshooting de Docker/WSL2, preparação das abas, gravação sem áudio e checklist de entrega.
 
 ### Relatórios por Etapa (`docs/relatorios-etapas/`)
 - **[Índice dos Relatórios por Etapa](docs/relatorios-etapas/README.md):**
